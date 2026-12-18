@@ -126,7 +126,9 @@ ticket 28 is closed for test mode.
 
 ## What to do
 
-1. **Name the two businesses in this file**, from the switcher, using the `963cdeab` test above.
+1. ~~**Name the two businesses in this file**, from the switcher, using the `963cdeab` test above.~~ **Done 2026-11-12** ([paystack-go-live 04](../../paystack-go-live/issues/04-identify-the-paystack-business.md)):
+   **SpellCode** holds `963cdeab` and is the application's business. The other business is
+   **Chase Bank**, and its live webhook points at a different Supabase project, not SpellCode's.
 2. ~~Decide what happens to the ₦120,000.~~ **Done 2026-09-28 — closed as a no-op**, see "The money
    is not real". Kept rather than deleted so the decision is not re-litigated.
 3. **Establish when `PAYSTACK_SECRET_KEY` changed**, and whether anything else in `.env` moved with
